@@ -1,0 +1,26 @@
+Software Quality Engineering - Lab-07 / Task-02
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-07/Tasks/Task-02/task_02_phone_rejects_letters.py
+Run at  : 2026-12-10 22:12:32 (local time, UTC+0500)
+Duration: 10.6 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u task_02_phone_rejects_letters.py
+------------------------------ console output ------------------------------
+NEGATIVE TEST - letters typed : abcdefghij
+  Value kept in the field     : 'abcdefghij'
+  Field rules (pattern/max)   : \d* / 10
+  Field valid after submit?   : False
+  Browser validation message  : Please match the requested format.
+  Field border colour         : rgb(220, 53, 69)
+  Form submitted (pop-up)?    : False
+  Screenshot saved            : task-02-letters-rejected.png
+  Observation: the box lets letters be TYPED, but the form
+  does not accept them - submission is blocked and the field is invalid.
+
+POSITIVE CONTROL - digits typed: 0300123456
+  Field valid?                : True
+  Field border colour         : rgb(25, 135, 84)
+  Screenshot saved            : task-02-digits-accepted.png
+
+RESULT: PASS - alphabetical input is not accepted by the phone field.
+------------------------------ completed (exit 0) ------------------------------

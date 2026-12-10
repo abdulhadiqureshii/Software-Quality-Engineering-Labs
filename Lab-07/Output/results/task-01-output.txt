@@ -1,0 +1,23 @@
+Software Quality Engineering - Lab-07 / Task-01
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-07/Tasks/Task-01/task_01_required_fields_empty.py
+Run at  : 2026-12-10 22:13:20 (local time, UTC+0500)
+Duration: 7.8 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u task_01_required_fields_empty.py
+------------------------------ console output ------------------------------
+Required fields found on the form: firstName, lastName, gender-radio-1, gender-radio-2, gender-radio-3, userNumber
+
+Field           Valid?  Colour                              Browser validation message
+firstName       False   rgb(220, 53, 69) (border)           Please fill out this field.
+lastName        False   rgb(220, 53, 69) (border)           Please fill out this field.
+gender-radio-1  False   rgba(220, 53, 69, 1) (label text)   Please select one of these options.
+gender-radio-2  False   rgba(220, 53, 69, 1) (label text)   Please select one of these options.
+gender-radio-3  False   rgba(220, 53, 69, 1) (label text)   Please select one of these options.
+userNumber      False   rgb(220, 53, 69) (border)           Please fill out this field.
+
+Form submitted / success pop-up shown: False
+Every required field flagged with an error: True
+RESULT: PASS
+Screenshot saved: task-01-output.png
+------------------------------ completed (exit 0) ------------------------------

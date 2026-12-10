@@ -1,0 +1,19 @@
+Software Quality Engineering - Lab-07 / Task-03
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-07/Tasks/Task-03/task_03_password_confirmation_mismatch.py
+Run at  : 2026-12-10 22:12:47 (local time, UTC+0500)
+Duration: 15.5 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u task_03_password_confirmation_mismatch.py
+------------------------------ console output ------------------------------
+Username         : abdulhadi115
+Password         : Lab07Pass!
+Confirm Password : Different99   (deliberately different)
+
+Error shown on page: Passwords do not match.
+Current URL        : https://practice.expandtesting.com/register
+Stayed on the register page (not registered): True
+Error mentions the passwords not matching  : True
+Screenshot saved: task-03-output.png
+RESULT: PASS
+------------------------------ completed (exit 0) ------------------------------
