@@ -1,0 +1,12 @@
+Software Quality Engineering - Lab-04 / Exercise-01
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-04/Exercises/Exercise-01/exercise_01_simple_alert.py
+Run at  : 2026-12-10 22:09:15 (local time, UTC+0500)
+Duration: 5.7 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u exercise_01_simple_alert.py
+------------------------------ console output ------------------------------
+Alert text: You clicked a button
+Alert accepted.
+Screenshot saved: exercise-01-output.png
+------------------------------ completed (exit 0) ------------------------------

@@ -1,0 +1,15 @@
+Software Quality Engineering - Lab-04 / Task-02
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-04/Tasks/Task-02/task_02_confirm_dismiss_result.py
+Run at  : 2026-12-10 22:10:00 (local time, UTC+0500)
+Duration: 6.7 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u task_02_confirm_dismiss_result.py
+------------------------------ console output ------------------------------
+Confirm dialog text: Do you confirm action?
+Confirm dialog dismissed (Cancel).
+Result text on page: You selected Cancel
+Expected text      : You selected Cancel
+Verification       : PASS
+Screenshot saved: task-02-output.png
+------------------------------ completed (exit 0) ------------------------------

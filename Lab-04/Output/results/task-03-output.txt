@@ -1,0 +1,14 @@
+Software Quality Engineering - Lab-04 / Task-03
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-04/Tasks/Task-03/task_03_prompt_with_my_name.py
+Run at  : 2026-12-10 22:10:11 (local time, UTC+0500)
+Duration: 7.6 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u task_03_prompt_with_my_name.py
+------------------------------ console output ------------------------------
+Prompt message : Please enter your name
+Name entered   : Abdul Hadi Qureshi
+Response text  : You entered Abdul Hadi Qureshi
+Name appears in the response: YES - PASS
+Screenshot saved: task-03-output.png
+------------------------------ completed (exit 0) ------------------------------

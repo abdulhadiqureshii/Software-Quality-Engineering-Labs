@@ -1,0 +1,17 @@
+Software Quality Engineering - Lab-04 / Task-01
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-04/Tasks/Task-01/task_01_handle_all_alert_types.py
+Run at  : 2026-12-10 22:09:44 (local time, UTC+0500)
+Duration: 10.0 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u task_01_handle_all_alert_types.py
+------------------------------ console output ------------------------------
+[1] Simple alert text : You clicked a button
+[1] Simple alert accepted (OK).
+[2] Confirm text      : Do you confirm action?
+[2] Page result       : You selected Ok
+[3] Prompt message    : Please enter your name
+[3] Prompt response   : You entered Selenium Lab 04
+RESULT: all three dialog types handled successfully.
+Screenshot saved: task-01-output.png
+------------------------------ completed (exit 0) ------------------------------

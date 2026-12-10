@@ -1,0 +1,12 @@
+Software Quality Engineering - Lab-04 / Exercise-02
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-04/Exercises/Exercise-02/exercise_02_confirm_dialog.py
+Run at  : 2026-12-10 22:09:24 (local time, UTC+0500)
+Duration: 6.4 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u exercise_02_confirm_dialog.py
+------------------------------ console output ------------------------------
+Confirm text: Do you confirm action?
+Page result: You selected Cancel
+Screenshot saved: exercise-02-output.png
+------------------------------ completed (exit 0) ------------------------------
