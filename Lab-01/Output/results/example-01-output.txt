@@ -1,0 +1,15 @@
+Software Quality Engineering - Lab-01 / Example-01
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-01/Examples/Example-01/example_01_basic_navigation.py
+Run at  : 2026-12-10 22:07:54 (local time, UTC+0500)
+Duration: 17.1 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u example_01_basic_navigation.py
+------------------------------ console output ------------------------------
+Title: Google
+Title: Wikipedia
+After Back: Google
+After Forward: Wikipedia
+After Refresh: Wikipedia
+Screenshot saved: example-01-output.png
+------------------------------ completed (exit 0) ------------------------------

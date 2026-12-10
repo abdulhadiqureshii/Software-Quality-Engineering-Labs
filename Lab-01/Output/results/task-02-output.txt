@@ -1,0 +1,16 @@
+Software Quality Engineering - Lab-01 / Task-02
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-01/Tasks/Task-02/task_02_browser_history.py
+Run at  : 2026-12-10 22:08:43 (local time, UTC+0500)
+Duration: 8.7 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u task_02_browser_history.py
+------------------------------ console output ------------------------------
+Opened page 1: Software testing - Wikipedia
+Opened page 2: Software quality - Wikipedia
+Opened page 3: Selenium (software) - Wikipedia
+Title after back() twice  : Software testing - Wikipedia
+Title after forward() once: Software quality - Wikipedia
+Screenshots saved: task-02-after-back.png, task-02-output.png
+Browser closed.
+------------------------------ completed (exit 0) ------------------------------

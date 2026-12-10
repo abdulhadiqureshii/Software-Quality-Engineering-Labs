@@ -1,0 +1,14 @@
+Software Quality Engineering - Lab-01 / Task-03
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-01/Tasks/Task-03/task_03_refresh_verification.py
+Run at  : 2026-12-10 22:08:55 (local time, UTC+0500)
+Duration: 5.8 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u task_03_refresh_verification.py
+------------------------------ console output ------------------------------
+Title before refresh: Selenium
+Title after refresh : Selenium
+Result: the title remained the SAME before and after refresh.
+Screenshot saved: task-03-output.png
+Browser closed.
+------------------------------ completed (exit 0) ------------------------------

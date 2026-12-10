@@ -1,0 +1,12 @@
+Software Quality Engineering - Lab-01 / Example-02
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-01/Examples/Example-02/example_02_page_information.py
+Run at  : 2026-12-10 22:08:15 (local time, UTC+0500)
+Duration: 5.5 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u example_02_page_information.py
+------------------------------ console output ------------------------------
+Current URL: https://www.python.org/
+Page Title: Welcome to Python.org
+Screenshot saved: example-02-output.png
+------------------------------ completed (exit 0) ------------------------------

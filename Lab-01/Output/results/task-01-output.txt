@@ -1,0 +1,21 @@
+Software Quality Engineering - Lab-01 / Task-01
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-01/Tasks/Task-01/task_01_three_website_navigation.py
+Run at  : 2026-12-10 22:08:24 (local time, UTC+0500)
+Duration: 15.0 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u task_01_three_website_navigation.py
+------------------------------ console output ------------------------------
+Website 1 -> Title: Sindh Madressatul Islam University
+Website 1 -> URL  : https://www.smiu.edu.pk/
+Website 2 -> Title: Welcome to Python.org
+Website 2 -> URL  : https://www.python.org/
+Website 3 -> Title: Selenium
+Website 3 -> URL  : https://www.selenium.dev/
+After back() twice  -> Title: Sindh Madressatul Islam University
+After back() twice  -> URL  : https://www.smiu.edu.pk/
+After forward() once -> Title: Welcome to Python.org
+After forward() once -> URL  : https://www.python.org/
+Screenshots saved: task-01-website-1/2/3.png, task-01-output.png
+Browser closed with quit().
+------------------------------ completed (exit 0) ------------------------------
