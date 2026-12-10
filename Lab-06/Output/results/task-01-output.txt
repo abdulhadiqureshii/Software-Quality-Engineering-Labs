@@ -1,0 +1,19 @@
+Software Quality Engineering - Lab-06 / Task-01
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-06/Tasks/Task-01/task_01_three_website_screenshots.py
+Run at  : 2026-12-10 22:10:59 (local time, UTC+0500)
+Duration: 16.1 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u task_01_three_website_screenshots.py
+------------------------------ console output ------------------------------
+1. Sindh Madressatul Islam University
+   URL  : https://www.smiu.edu.pk/
+   Saved: task-01-1-smiu.png (OK)
+2. Welcome to Python.org
+   URL  : https://www.python.org/
+   Saved: task-01-2-python.png (OK)
+3. Wikipedia
+   URL  : https://www.wikipedia.org/
+   Saved: task-01-3-wikipedia.png (OK)
+All 3 screenshots saved.
+------------------------------ completed (exit 0) ------------------------------

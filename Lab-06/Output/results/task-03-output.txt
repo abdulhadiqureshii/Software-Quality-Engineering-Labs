@@ -1,0 +1,32 @@
+Software Quality Engineering - Lab-06 / Task-03
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-06/Tasks/Task-03/task_03_timestamped_failure_screenshots.py
+Run at  : 2026-12-10 22:11:29 (local time, UTC+0500)
+Duration: 19.2 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u task_03_timestamped_failure_screenshots.py
+------------------------------ console output ------------------------------
+test_1_title_contains_python (__main__.PythonOrgTests.test_1_title_contains_python) ... ok
+test_2_search_box_is_present (__main__.PythonOrgTests.test_2_search_box_is_present) ... ok
+test_3_deliberate_failure_wrong_title (__main__.PythonOrgTests.test_3_deliberate_failure_wrong_title)
+Fails on purpose to demonstrate the automatic failure screenshot. ... FAIL
+
+  >> test_3_deliberate_failure_wrong_title failed - screenshot saved: task-03-FAIL-test_3_deliberate_failure_wrong_title-20261210_221146.png
+
+======================================================================
+FAIL: test_3_deliberate_failure_wrong_title (__main__.PythonOrgTests.test_3_deliberate_failure_wrong_title)
+Fails on purpose to demonstrate the automatic failure screenshot.
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\ESHOP\Documents\Software-Quality-Engineering-Labs\Lab-06\Tasks\Task-03\task_03_timestamped_failure_screenshots.py", line 75, in test_3_deliberate_failure_wrong_title
+    self.assertEqual(self.driver.title, "This Title Does Not Exist")
+AssertionError: 'Welcome to Python.org' != 'This Title Does Not Exist'
+- Welcome to Python.org
++ This Title Does Not Exist
+
+
+----------------------------------------------------------------------
+Ran 3 tests in 18.997s
+
+FAILED (failures=1)
+------------------------------ ended with exit code 1 ------------------------------

@@ -1,0 +1,14 @@
+Software Quality Engineering - Lab-06 / Task-02
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-06/Tasks/Task-02/task_02_header_screenshot.py
+Run at  : 2026-12-10 22:11:19 (local time, UTC+0500)
+Duration: 6.0 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u task_02_header_screenshot.py
+------------------------------ console output ------------------------------
+Website       : Welcome to Python.org
+Header found  : <header class='main-header'>
+Header size   : 1139 x 559 px
+Header image  : task-02-header-only.png
+Full page shot: task-02-full-page-for-comparison.png
+------------------------------ completed (exit 0) ------------------------------

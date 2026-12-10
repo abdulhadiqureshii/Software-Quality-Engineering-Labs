@@ -1,0 +1,11 @@
+Software Quality Engineering - Lab-06 / Exercise-02
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-06/Exercises/Exercise-02/exercise_02_element_screenshot.py
+Run at  : 2026-12-10 22:10:35 (local time, UTC+0500)
+Duration: 7.5 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u exercise_02_element_screenshot.py
+------------------------------ console output ------------------------------
+Element screenshot saved: exercise-02-google_logo.png
+Element size (px): 375 x 150
+------------------------------ completed (exit 0) ------------------------------
