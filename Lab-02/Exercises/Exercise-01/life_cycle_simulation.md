@@ -8,7 +8,6 @@
 * **My log given to the partner:** `Tasks/Task-04/defect_reports.csv` (7 reports, BUG_001–BUG_007).
 * **Partner's log I received:** a classmate's Lab 02 defect report file with 9 reports
   (written here as P-BUG_001 … P-BUG_009 so they are not confused with mine).
-* **Partner:** ______________________ (name / reg. no.)
 
 ## Step 2 – Triage of the partner's defects
 
