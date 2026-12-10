@@ -1,0 +1,2 @@
+# Selenium 4.6+ includes Selenium Manager, which sets up the Chrome driver automatically.
+selenium>=4.6,<5
