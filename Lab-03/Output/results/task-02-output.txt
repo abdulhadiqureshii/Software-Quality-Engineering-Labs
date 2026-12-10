@@ -1,0 +1,15 @@
+Software Quality Engineering - Lab-03 / Task-02
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-03/Tasks/Task-02/task_02_checkbox_state_verification.py
+Run at  : 2026-12-10 22:18:59 (local time, UTC+0500)
+Duration: 9.0 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u task_02_checkbox_state_verification.py
+------------------------------ console output ------------------------------
+Checkbox          : Reading
+Initial state     : False
+After 1st click   : True -> changed
+After 2nd click   : False -> back to original
+RESULT: PASS
+Screenshots saved: task-02-after-first-click.png, task-02-output.png
+------------------------------ completed (exit 0) ------------------------------

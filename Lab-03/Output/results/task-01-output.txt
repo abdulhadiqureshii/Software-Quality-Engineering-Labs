@@ -1,0 +1,17 @@
+Software Quality Engineering - Lab-03 / Task-01
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-03/Tasks/Task-01/task_01_registration_form_basics.py
+Run at  : 2026-12-10 22:18:49 (local time, UTC+0500)
+Duration: 6.2 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u task_01_registration_form_basics.py
+------------------------------ console output ------------------------------
+Field       Expected                        Actual                          Match
+firstName   Abdul Hadi                      Abdul Hadi                      YES
+lastName    Qureshi                         Qureshi                         YES
+userEmail   abdulhadi.student@example.com   abdulhadi.student@example.com   YES
+userNumber  0300123456                      0300123456                      YES
+gender      Male selected                   True                            YES
+RESULT: PASS - all values entered correctly
+Screenshot saved: task-01-output.png
+------------------------------ completed (exit 0) ------------------------------

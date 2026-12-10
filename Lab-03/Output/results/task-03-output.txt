@@ -1,0 +1,21 @@
+Software Quality Engineering - Lab-03 / Task-03
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-03/Tasks/Task-03/task_03_radio_button_selection.py
+Run at  : 2026-12-10 22:19:11 (local time, UTC+0500)
+Duration: 6.4 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u task_03_radio_button_selection.py
+------------------------------ console output ------------------------------
+Gender options found: 3
+   Group state: {'Male': False, 'Female': False, 'Other': False}
+Select 'Male'
+   Group state: {'Male': True, 'Female': False, 'Other': False}
+Select 'Female'
+   Group state: {'Male': False, 'Female': True, 'Other': False}
+Male selected after 1st choice              : True
+Female selected after 2nd choice            : True
+Male automatically unselected               : True
+Only one option selected in the group       : True
+RESULT: PASS
+Screenshot saved: task-03-output.png
+------------------------------ completed (exit 0) ------------------------------

@@ -1,0 +1,23 @@
+Software Quality Engineering - Lab-03 / Example-01
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-03/Examples/Example-01/example_01_text_input_clear_submit.py
+Run at  : 2026-12-10 22:22:58 (local time, UTC+0500)
+Duration: 21.5 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u example_01_text_input_clear_submit.py
+------------------------------ console output ------------------------------
+--- Google ---
+Typed       : Selenium WebDriver tutorial
+After clear : ''
+Typed again : Software Quality Engineering
+Google showed its 'unusual traffic' check page to the automated
+browser (screenshot: example-01-google-blocked.png), so no results
+page was returned. Repeating the same steps on the next site.
+--- DuckDuckGo ---
+Typed       : Selenium WebDriver tutorial
+After clear : ''
+Typed again : Software Quality Engineering
+Results page title: Software Quality Engineering at DuckDuckGo
+Results page URL  : https://duckduckgo.com/?ia=web&origin=funnel_home_website&t=h_&q=Software+Quality+Engineering
+Screenshot saved: example-01-output.png
+------------------------------ completed (exit 0) ------------------------------

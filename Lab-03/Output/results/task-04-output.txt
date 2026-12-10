@@ -1,0 +1,27 @@
+Software Quality Engineering - Lab-03 / Task-04
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-03/Tasks/Task-04/task_04_dropdown_selection.py
+Run at  : 2026-12-10 22:19:21 (local time, UTC+0500)
+Duration: 6.7 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u task_04_dropdown_selection.py
+------------------------------ console output ------------------------------
+Options in the dropdown (index, text, value):
+   (0, 'Red', 'red')
+   (1, 'Blue', '1')
+   (2, 'Green', '2')
+   (3, 'Yellow', '3')
+   (4, 'Purple', '4')
+   (5, 'Black', '5')
+   (6, 'White', '6')
+   (7, 'Voilet', '7')
+   (8, 'Indigo', '8')
+   (9, 'Magenta', '9')
+   (10, 'Aqua', '10')
+Initially selected: Red
+select_by_visible_text('Purple') -> Purple
+select_by_index(2)               -> Green (expected: Green)
+select_by_value('6')             -> White (expected: White)
+RESULT: PASS - all three selection methods worked
+Screenshot saved: task-04-output.png
+------------------------------ completed (exit 0) ------------------------------

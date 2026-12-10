@@ -1,0 +1,15 @@
+Software Quality Engineering - Lab-03 / Example-02
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-03/Examples/Example-02/example_02_checkbox_and_radio.py
+Run at  : 2026-12-10 22:18:38 (local time, UTC+0500)
+Duration: 7.7 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u example_02_checkbox_and_radio.py
+------------------------------ console output ------------------------------
+Checkbox 'Sports' selected BEFORE click: False
+Clicked its label using a JavaScript click (normal click was intercepted)
+Checkbox 'Sports' selected AFTER click : True
+Radio 'Male' selected BEFORE click     : False
+Radio 'Male' selected AFTER click      : True
+Screenshot saved: example-02-output.png
+------------------------------ completed (exit 0) ------------------------------
