@@ -1,0 +1,51 @@
+Software Quality Engineering - Lab-02 / Task-02
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-02/Tasks/Task-02/task_02_exploratory_bug_hunting.py
+Run at  : 2026-12-10 22:27:25 (local time, UTC+0500)
+Duration: 95.8 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u task_02_exploratory_bug_hunting.py
+------------------------------ console output ------------------------------
+Login -> Products page, standard_user: 0.19s, 0.16s
+Login -> Products page, performance_glitch_user: 5.15s, 5.64s
+OBS_01 [performance_glitch_user | Login / Products] Timed Login click until the product list was visible (2 runs each)
+       -> average 5.40s vs 0.18s for standard_user (30.7x slower)   (evidence: task-02-performance-glitch-products.png)
+OBS_02 [problem_user | Products page] Compared each product's image with standard_user
+       -> 1 distinct image file(s) for 6 products (standard_user: 6); image file shown: ['sl-404-Cq1a9k9X.jpg']   (evidence: task-02-problem-user-images.png)
+   baseline standard_user 'Name (Z to A)': order shown starts: Test.allTheThings() T-Shirt (Red), Sauce Labs Onesie, Sauce Labs Fleece Jacket ... -> CORRECTLY sorted
+   baseline standard_user 'Price (low to high)': order shown starts: 7.99, 9.99, 15.99 ... -> CORRECTLY sorted
+   baseline standard_user 'Price (high to low)': order shown starts: 49.99, 29.99, 15.99 ... -> CORRECTLY sorted
+OBS_03 [problem_user | Sorting] Chose sort 'Name (Z to A)'
+       -> order shown starts: Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Bolt T-Shirt ... -> NOT sorted   (evidence: task-02-sort-problem_user-name-za.png)
+OBS_04 [problem_user | Sorting] Chose sort 'Price (low to high)'
+       -> order shown starts: 29.99, 9.99, 15.99 ... -> NOT sorted   (evidence: task-02-sort-problem_user-price-low.png)
+OBS_05 [problem_user | Sorting] Chose sort 'Price (high to low)'
+       -> order shown starts: 29.99, 9.99, 15.99 ... -> NOT sorted   (evidence: task-02-sort-problem_user-price-high.png)
+   standard_user Add-to-cart, per product (name, button before->after, badge before->after):
+      Sauce Labs Backpack                  'Add to cart' -> 'Remove'   badge 0 -> 1
+      Sauce Labs Bike Light                'Add to cart' -> 'Remove'   badge 1 -> 2
+      Sauce Labs Bolt T-Shirt              'Add to cart' -> 'Remove'   badge 2 -> 3
+      Sauce Labs Fleece Jacket             'Add to cart' -> 'Remove'   badge 3 -> 4
+      Sauce Labs Onesie                    'Add to cart' -> 'Remove'   badge 4 -> 5
+      Test.allTheThings() T-Shirt (Red)    'Add to cart' -> 'Remove'   badge 5 -> 6
+   problem_user Add-to-cart, per product (name, button before->after, badge before->after):
+      Sauce Labs Backpack                  'Add to cart' -> 'Remove'   badge 0 -> 1
+      Sauce Labs Bike Light                'Add to cart' -> 'Remove'   badge 1 -> 2
+      Sauce Labs Bolt T-Shirt              'Add to cart' -> 'Add to cart'   badge 2 -> 2
+      Sauce Labs Fleece Jacket             'Add to cart' -> 'Add to cart'   badge 2 -> 2
+      Sauce Labs Onesie                    'Add to cart' -> 'Add to cart'   badge 2 -> 2
+      Test.allTheThings() T-Shirt (Red)    'Add to cart' -> 'Add to cart'   badge 2 -> 2
+OBS_06 [problem_user | Cart badge] Clicked 'Add to cart' on all 6 products one by one
+       -> badge went up for 2 of 6 products; did NOT go up for: Sauce Labs Bolt T-Shirt, Sauce Labs Fleece Jacket, Sauce Labs Onesie, Test.allTheThings() T-Shirt (Red); final badge = 2   (evidence: task-02-add-to-cart-problem_user.png)
+OBS_07 [problem_user | Cart badge] Clicked 'Remove' on the first product showing Remove
+       -> badge 2 -> 2 (did NOT go down)   (evidence: task-02-remove-problem-user.png)
+OBS_08 [problem_user | Product details] Clicked the first product's name
+       -> clicked 'Sauce Labs Backpack', details page shows 'Sauce Labs Fleece Jacket' (MISMATCH)   (evidence: task-02-details-problem_user.png)
+   baseline standard_user checkout: moved to 'Checkout: Overview' (https://www.saucedemo.com/checkout-step-two.html); after Finish: Thank you for your order!
+OBS_09 [problem_user | Checkout - Your Information] Typed First='Abdul', Last='Qureshi', Zip='75500'
+       -> fields now contain {'first-name': 'i', 'last-name': '', 'postal-code': '75500'} -> WRONG: {'first-name': 'i', 'last-name': ''}   (evidence: task-02-checkout-form-problem_user.png)
+OBS_10 [problem_user | Checkout - Continue] Clicked Continue on the checkout form
+       -> stayed on the form with error: 'Error: Last Name is required'   (evidence: task-02-checkout-continue-problem_user.png)
+
+10 observations written to task-02-observations.csv
+------------------------------ completed (exit 0) ------------------------------

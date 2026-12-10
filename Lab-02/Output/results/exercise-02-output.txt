@@ -1,0 +1,41 @@
+Software Quality Engineering - Lab-02 / Exercise-02
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-02/Exercises/Exercise-02/exercise_02_checkout_challenge.py
+Run at  : 2026-12-10 22:29:49 (local time, UTC+0500)
+Duration: 54.8 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u exercise_02_checkout_challenge.py
+------------------------------ console output ------------------------------
+C1 Leave First Name blank and press Continue
+     expected: Stay on the form with an error naming First Name
+     actual  : error shown: 'Error: First Name is required'  ->  PASS  (exercise-02-C1-blank-first.png)
+C2 Leave Last Name blank and press Continue
+     expected: Stay on the form with an error naming Last Name
+     actual  : error shown: 'Error: Last Name is required'  ->  PASS  (exercise-02-C2-blank-last.png)
+C3 Leave Postal Code blank and press Continue
+     expected: Stay on the form with an error naming Postal Code
+     actual  : error shown: 'Error: Postal Code is required'  ->  PASS  (exercise-02-C3-blank-postal.png)
+C4 Postal code 'ABC!@#$%' (letters and symbols)
+     expected: Postal code rejected - it should contain only digits
+     actual  : accepted, moved to Checkout: Overview  ->  FAIL  (exercise-02-C4-postal-symbols.png)
+C5 300-character First and Last Name
+     expected: A sensible maximum length is enforced or the user is warned
+     actual  : accepted all 300 characters, moved to Checkout: Overview  ->  FAIL  (exercise-02-C5-long-names.png)
+C6 3 items [29.99, 9.99, 15.99]: check Item total and Total
+     expected: Item total = 55.97 and Total = Item total + Tax
+     actual  : Item total 55.97, Tax 4.48 (8.00%), Total 60.45  ->  PASS  (exercise-02-C6-overview-3-items.png)
+C7 On Overview press the browser Back button
+     expected: Return to Your Information with the typed details still filled in
+     actual  : returned to the form; field values now {'first-name': '', 'last-name': '', 'postal-code': ''}  ->  FAIL  (exercise-02-C7-back-button.png)
+C8 Refresh the page on Checkout: Overview
+     expected: The same items are still in the order summary
+     actual  : items before refresh: 3, after refresh: 3  ->  PASS  (exercise-02-C8-refresh-overview.png)
+C9 Complete checkout with 3 item(s)
+     expected: Order confirmation shown and the cart is emptied
+     actual  : header 'Thank you for your order!', cart badge gone  ->  PASS  (exercise-02-C9-finish-3-items.png)
+C10 Complete checkout with 1 item(s)
+     expected: Order confirmation shown and the cart is emptied
+     actual  : header 'Thank you for your order!', cart badge gone  ->  PASS  (exercise-02-C10-finish-1-items.png)
+
+10 conditions executed: 7 PASS, 3 FAIL -> exercise-02-checkout-conditions.csv
+------------------------------ completed (exit 0) ------------------------------

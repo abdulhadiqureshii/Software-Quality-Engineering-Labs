@@ -1,0 +1,11 @@
+Condition ID,Test condition,Expected,Actual,Status,Evidence
+C1,Leave First Name blank and press Continue,Stay on the form with an error naming First Name,error shown: 'Error: First Name is required',PASS,exercise-02-C1-blank-first.png
+C2,Leave Last Name blank and press Continue,Stay on the form with an error naming Last Name,error shown: 'Error: Last Name is required',PASS,exercise-02-C2-blank-last.png
+C3,Leave Postal Code blank and press Continue,Stay on the form with an error naming Postal Code,error shown: 'Error: Postal Code is required',PASS,exercise-02-C3-blank-postal.png
+C4,Postal code 'ABC!@#$%' (letters and symbols),Postal code rejected - it should contain only digits,"accepted, moved to Checkout: Overview",FAIL,exercise-02-C4-postal-symbols.png
+C5,300-character First and Last Name,A sensible maximum length is enforced or the user is warned,"accepted all 300 characters, moved to Checkout: Overview",FAIL,exercise-02-C5-long-names.png
+C6,"3 items [29.99, 9.99, 15.99]: check Item total and Total",Item total = 55.97 and Total = Item total + Tax,"Item total 55.97, Tax 4.48 (8.00%), Total 60.45",PASS,exercise-02-C6-overview-3-items.png
+C7,On Overview press the browser Back button,Return to Your Information with the typed details still filled in,"returned to the form; field values now {'first-name': '', 'last-name': '', 'postal-code': ''}",FAIL,exercise-02-C7-back-button.png
+C8,Refresh the page on Checkout: Overview,The same items are still in the order summary,"items before refresh: 3, after refresh: 3",PASS,exercise-02-C8-refresh-overview.png
+C9,Complete checkout with 3 item(s),Order confirmation shown and the cart is emptied,"header 'Thank you for your order!', cart badge gone",PASS,exercise-02-C9-finish-3-items.png
+C10,Complete checkout with 1 item(s),Order confirmation shown and the cart is emptied,"header 'Thank you for your order!', cart badge gone",PASS,exercise-02-C10-finish-1-items.png

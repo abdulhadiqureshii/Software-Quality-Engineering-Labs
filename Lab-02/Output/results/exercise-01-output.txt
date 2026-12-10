@@ -1,0 +1,15 @@
+Software Quality Engineering - Lab-02 / Exercise-01
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-02/Exercises/Exercise-01/exercise_01_retest_bug_006.py
+Run at  : 2026-12-10 22:33:02 (local time, UTC+0500)
+Duration: 40.3 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u exercise_01_retest_bug_006.py
+------------------------------ console output ------------------------------
+Typed               : {'first-name': 'Abdul', 'last-name': 'Qureshi', 'postal-code': '75500'}
+Fields now contain  : {'first-name': 'i', 'last-name': '', 'postal-code': '75500'}
+After Continue      : error 'Error: Last Name is required'
+
+RETEST RESULT for BUG_006: FAIL (same behaviour as reported) -> status REOPENED
+Screenshots saved: exercise-01-retest-bug-006-form.png, exercise-01-retest-bug-006-continue.png
+------------------------------ completed (exit 0) ------------------------------

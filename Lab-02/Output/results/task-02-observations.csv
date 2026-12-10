@@ -1,0 +1,11 @@
+Observation ID,Account,Area,What I did,What actually happened,Evidence
+OBS_01,performance_glitch_user,Login / Products,Timed Login click until the product list was visible (2 runs each),average 5.40s vs 0.18s for standard_user (30.7x slower),task-02-performance-glitch-products.png
+OBS_02,problem_user,Products page,Compared each product's image with standard_user,1 distinct image file(s) for 6 products (standard_user: 6); image file shown: ['sl-404-Cq1a9k9X.jpg'],task-02-problem-user-images.png
+OBS_03,problem_user,Sorting,Chose sort 'Name (Z to A)',"order shown starts: Sauce Labs Backpack, Sauce Labs Bike Light, Sauce Labs Bolt T-Shirt ... -> NOT sorted",task-02-sort-problem_user-name-za.png
+OBS_04,problem_user,Sorting,Chose sort 'Price (low to high)',"order shown starts: 29.99, 9.99, 15.99 ... -> NOT sorted",task-02-sort-problem_user-price-low.png
+OBS_05,problem_user,Sorting,Chose sort 'Price (high to low)',"order shown starts: 29.99, 9.99, 15.99 ... -> NOT sorted",task-02-sort-problem_user-price-high.png
+OBS_06,problem_user,Cart badge,Clicked 'Add to cart' on all 6 products one by one,"badge went up for 2 of 6 products; did NOT go up for: Sauce Labs Bolt T-Shirt, Sauce Labs Fleece Jacket, Sauce Labs Onesie, Test.allTheThings() T-Shirt (Red); final badge = 2",task-02-add-to-cart-problem_user.png
+OBS_07,problem_user,Cart badge,Clicked 'Remove' on the first product showing Remove,badge 2 -> 2 (did NOT go down),task-02-remove-problem-user.png
+OBS_08,problem_user,Product details,Clicked the first product's name,"clicked 'Sauce Labs Backpack', details page shows 'Sauce Labs Fleece Jacket' (MISMATCH)",task-02-details-problem_user.png
+OBS_09,problem_user,Checkout - Your Information,"Typed First='Abdul', Last='Qureshi', Zip='75500'","fields now contain {'first-name': 'i', 'last-name': '', 'postal-code': '75500'} -> WRONG: {'first-name': 'i', 'last-name': ''}",task-02-checkout-form-problem_user.png
+OBS_10,problem_user,Checkout - Continue,Clicked Continue on the checkout form,stayed on the form with error: 'Error: Last Name is required',task-02-checkout-continue-problem_user.png
