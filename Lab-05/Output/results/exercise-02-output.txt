@@ -1,0 +1,12 @@
+Software Quality Engineering - Lab-05 / Exercise-02
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-05/Exercises/Exercise-02/exercise_02_explicit_wait.py
+Run at  : 2026-12-10 22:19:41 (local time, UTC+0500)
+Duration: 11.8 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u exercise_02_explicit_wait.py
+------------------------------ console output ------------------------------
+Button clicked after it became clickable.
+Color change element visible: Color Change
+Screenshot saved: exercise-02-output.png
+------------------------------ completed (exit 0) ------------------------------

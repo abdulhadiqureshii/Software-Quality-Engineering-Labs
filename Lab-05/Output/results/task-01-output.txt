@@ -1,0 +1,15 @@
+Software Quality Engineering - Lab-05 / Task-01
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-05/Tasks/Task-01/task_01_explicit_wait_dynamic_buttons.py
+Run at  : 2026-12-10 22:22:32 (local time, UTC+0500)
+Duration: 12.5 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u task_01_explicit_wait_dynamic_buttons.py
+------------------------------ console output ------------------------------
+At page load : 'enableAfter' enabled = False | 'colorChange' class = mt-4 btn btn-primary | 'visibleAfter' on page = False
+[ 5.2s] 'enableAfter' is now clickable -> clicked with normal click
+[ 5.3s] 'colorChange' changed colour: rgba(220, 53, 69, 1) -> clicked with normal click
+[ 5.4s] 'visibleAfter' is now visible: 'Visible After 5 Seconds' -> clicked with JS click (footer covered the button)
+RESULT: PASS - all three dynamic buttons were waited for and clicked.
+Screenshots saved: task-01-before-waits.png, task-01-output.png
+------------------------------ completed (exit 0) ------------------------------

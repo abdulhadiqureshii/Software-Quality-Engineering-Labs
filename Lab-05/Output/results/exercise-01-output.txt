@@ -1,0 +1,12 @@
+Software Quality Engineering - Lab-05 / Exercise-01
+Student : Abdul Hadi Qureshi (CSC-23F-115)
+Script  : Lab-05/Exercises/Exercise-01/exercise_01_implicit_wait.py
+Run at  : 2026-12-10 22:19:32 (local time, UTC+0500)
+Duration: 5.9 s
+Python 3.12.10 | Selenium 4.54.0 | Chrome 158.0.8127.108 | Windows 11
+Command : python -u exercise_01_implicit_wait.py
+------------------------------ console output ------------------------------
+Button text: Will enable 5 seconds
+Enabled at the moment it was found: False
+Screenshot saved: exercise-01-output.png
+------------------------------ completed (exit 0) ------------------------------
